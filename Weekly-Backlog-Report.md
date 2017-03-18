@@ -1,5 +1,7 @@
 Weekly Backlog Report
 
+![](https://github.com/pheerathat/mountainpaths/blob/master/diagrams/burndown.png?raw=true)
+
 ***
 Day |Week |Sprint |Date |Add |Success|Remain
 -------------|-----|-------|-----|----|-------|------------------
