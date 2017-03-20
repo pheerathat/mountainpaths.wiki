@@ -1,5 +1,6 @@
-Weekly Backlog Report
+## Weekly Backlog Report
 
+### Burndown Chart
 ![](https://github.com/pheerathat/mountainpaths/blob/master/diagrams/burndown.png?raw=true)
 
 ***
