@@ -3,6 +3,7 @@ This week, we did the meeting to analyze the project statement together to make 
 Mr. Pheerathat Sae-Tang
 
 Created the class diagram in Activity Diagram.
+
 Roughly designed the relationship of the classes.
 
 Ms.Puntaree Chamnantongpaivan 
