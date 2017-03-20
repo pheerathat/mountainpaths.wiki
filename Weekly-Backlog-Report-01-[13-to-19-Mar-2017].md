@@ -18,3 +18,10 @@ Day |Sprint |Date |Add |Done/Archived|Remain
 | Design Use-Case Diagram | 19 Mar 2017 | Moved to Doing     | Puntaree Chamnantongpaivan |
 | Design Class Diagram    | 19 Mar 2017 | Moved to Done      | Pheerathat Sae-Tang        |
 | Design Use-Case Diagram | 19 Mar 2017 | Moved to Done      | Puntaree Chamnantongpaivan |
+| Implementation of int indexOfLowestElevPath(Graphics g) | 19 Mar 2017 | Created in Backlog  | Puntaree Chamnantongpaivan |
+| Implementation of void drawMap(Graphics g) | 19 Mar 2017 | Created in Backlog  | Puntaree Chamnantongpaivan |
+| Implementation of int indexOfMinInCol(int col) | 19 Mar 2017 | Created in Backlog  | Puntaree Chamnantongpaivan |Implementation of int findMaxValue() | 19 Mar 2017 | Created in Backlog  | Puntaree Chamnantongpaivan 
+| Implementation of int findMinValue() | 19 Mar 2017 | Created in Backlog  | Puntaree Chamnantongpaivan
+| Implementation of MapDataDrawer(String filename, int rows, int cols) | 19 Mar 2017 | Created in Backlog  | Puntaree Chamnantongpaivan
+
+
