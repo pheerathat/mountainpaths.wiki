@@ -9,8 +9,8 @@ Day |Sprint |Date |Add |Done/Archived|Remain
 
 Activities
 
-| Backlog Card            | Date        | Action             | By                         |
-|-------------------------|-------------|--------------------|----------------------------|
+|       Backlog Card      |     Date    |       Action       |             By             |
+|:-----------------------:|:-----------:|:------------------:|:--------------------------:|
 | Design Class Diagram    | 19 Mar 2017 | Created in Backlog | Pheerathat Sae-Tang        |
 | Design Use-Case Diagram | 19 Mar 2017 | Created in Backlog | Puntaree Chamnantongpaivan |
 | Design Class Diagram    | 19 Mar 2017 | Moved to Doing     | Pheerathat Sae-Tang        |
