@@ -1,1 +1,1 @@
-This place is reserved for activity diagram.
+![](https://github.com/pheerathat/mountainpaths/blob/master/diagrams/activityDiagram.png?raw=true)
