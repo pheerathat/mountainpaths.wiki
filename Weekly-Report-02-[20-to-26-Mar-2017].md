@@ -12,6 +12,6 @@ Roughly designed the relationship of the classes.
 ***
 
 
-**Ms.Puntaree Chamnantongpaivan **
+**Ms.Puntaree Chamnantongpaivan**
 
 Created sequence diagram.
