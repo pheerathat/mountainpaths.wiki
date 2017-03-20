@@ -23,5 +23,5 @@ Day |Sprint |Date |Add |Done/Archived|Remain
 | Implementation of int indexOfMinInCol(int col) | 19 Mar 2017 | Created in Backlog  | Puntaree Chamnantongpaivan |Implementation of int findMaxValue() | 19 Mar 2017 | Created in Backlog  | Puntaree Chamnantongpaivan 
 | Implementation of int findMinValue() | 19 Mar 2017 | Created in Backlog  | Puntaree Chamnantongpaivan
 | Implementation of MapDataDrawer(String filename, int rows, int cols) | 19 Mar 2017 | Created in Backlog  | Puntaree Chamnantongpaivan
-
+| Implementation of int drawLowestElevPath(Graphics g, int row) | 19 Mar 2017 | Created in Backlog  | Puntaree Chamnantongpaivan
 
