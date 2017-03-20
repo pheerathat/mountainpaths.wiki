@@ -1,4 +1,4 @@
-Weekly Report
+### Weekly Report
 
 This week we have done for two kinds of UML diagram:
    1. Class Diagram (drawn by Pheerathat Sae-Tang)
