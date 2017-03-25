@@ -1,5 +1,3 @@
-# API Document
-
 # Driver Class
 ## `public static void main(String[] args)`
 
