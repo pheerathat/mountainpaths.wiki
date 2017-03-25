@@ -16,6 +16,7 @@ Draw the burndown chart.
 ***
 
 **Mr. Pownthep Laokhunthot**
+
 Created sequence diagrams - Expand each method needed to be implemented by drawing sequence diagrams per each of them.
 
 Developed API Documents in Git Wiki.
