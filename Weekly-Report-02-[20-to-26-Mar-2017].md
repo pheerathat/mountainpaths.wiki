@@ -5,12 +5,14 @@ This week, we did the meeting to analyze the project statement together to make 
 
 **Mr. Pheerathat Sae-Tang**
 
-Created activity diagram.
-
-Roughly designed the relationship of the classes.
+Created activity diagram - Roughly designed the relationship of the classes.
 
 ***
 
 **Ms.Puntaree Chamnantongpaivan**
 
+Draw the burndown chart.
+
 **Mr. Pownthep Laokhunthot**
+
+Developed API documents in Git Wiki.
