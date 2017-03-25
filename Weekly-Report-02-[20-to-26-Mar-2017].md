@@ -11,7 +11,7 @@ Created activity diagram - Roughly designed the relationship of the classes.
 
 **Ms.Puntaree Chamnantongpaivan**
 
-Draw the burndown chart.
+Drew the burndown chart.
 
 ***
 
