@@ -17,4 +17,4 @@ Draw the burndown chart.
 
 **Mr. Pownthep Laokhunthot**
 
-Developed API documents in Git Wiki.
+Developed API Documents in Git Wiki.
