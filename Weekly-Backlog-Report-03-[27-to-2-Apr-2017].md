@@ -6,8 +6,8 @@
 Day |Sprint |Date |Add |Done/Archived|Remain
 -------------|-------|-----|----|-------|------------------
 0 |2 |28 Mar 2017 | 0 | 1 |4
-1 |2 |29 Mar 2017 | 0 | 3 |3
-2 |2 |31 Mar 2017 | 1 | 1 |3
+1 |2 |29 Mar 2017 | 0 | 4 |2
+2 |2 |31 Mar 2017 | 1 | 1 |2
 
 ### Activities
 
@@ -18,6 +18,8 @@ Implementation of MapDataDrawer(String filename, int rows, int cols)|28 Mar 2017
 Implementation of MapDataDrawer(String filename, int rows, int cols)|28 Mar 2017|Moved to Done|Thayakorn Wisuttisen
 Implementation of int findMinValue()|29 Mar 2017|Moved to Doing|Thayakorn Wisuttisen
 Implementation of int findMinValue()|29 Mar 2017|Moved to Done|Thayakorn Wisuttisen
+Implementation of int findMaxValue()|29 Mar 2017|Moved to Doing|Thayakorn Wisuttisen
+Implementation of int findMaxValue()|29 Mar 2017|Moved to Done|Thayakorn Wisuttisen
 Implementation of void drawMap(Graphics g)|29 Mar 2017|Moved to Doing|Thayakorn Wisuttisen
 Implementation of void drawMap(Graphics g)|29 Mar 2017|Moved to Done|Thayakorn Wisuttisen
 Implementation of int indexOfMinInCol(int col)|29 Mar 2017|Moved to Doing|Thayakorn Wisuttisen
