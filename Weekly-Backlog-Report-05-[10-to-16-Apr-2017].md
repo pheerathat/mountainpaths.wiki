@@ -5,7 +5,7 @@
 ***
 Day |Sprint |Date |Add |Done/Archived|Remain
 -------------|-------|-----|----|-------|------------------
-0 |3 |15 Apr 2017 | 0 | 1 |2
+0 |3 |15 Apr 2017 | 0 | 2 |1
 
 ### Activities
 
@@ -14,3 +14,5 @@ Day |Sprint |Date |Add |Done/Archived|Remain
 :-----:|:-----:|:-----:|:-----:
 Implementation of int drawLowestElevPath(Graphics g, int row)|15 Apr 2017|Moved to Doing|Thayakorn Wisuttisen
 Implementation of int drawLowestElevPath(Graphics g, int row)|15 Apr 2017|Moved to Done|Thayakorn Wisuttisen
+Fix int drawLowestElevPath(Graphics g, int row)|15 Apr 2017|Moved to Doing|Thayakorn Wisuttisen
+Fix int drawLowestElevPath(Graphics g, int row)|15 Apr 2017|Moved to Done|Thayakorn Wisuttisen
