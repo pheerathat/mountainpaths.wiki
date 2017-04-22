@@ -1,7 +1,7 @@
 ## Weekly Backlog Report
 
 ### Burndown Chart
-![](https://github.com/pheerathat/mountainpaths/blob/master/diagrams/burndownchart3.png?raw=true)
+![](https://github.com/pheerathat/mountainpaths/blob/master/diagrams/burndownchart5.png?raw=true)
 ***
 Day |Sprint |Date |Add |Done/Archived|Remain
 -------------|-------|-----|----|-------|------------------
