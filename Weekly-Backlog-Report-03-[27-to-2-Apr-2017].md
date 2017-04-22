@@ -14,12 +14,5 @@ Day |Sprint |Date |Add |Done/Archived|Remain
 ***
 **Backlog Card**|**Date**|**Action**|**By**
 :-----:|:-----:|:-----:|:-----:
-Design activity diagram|20 Mar 2017|Created in Backlog|Pheerathat Sae-Tang
-Design sequence diagram|20 Mar 2017|Created in Backlog|Pownthep Laokhunthot
-Design activity diagram|20 Mar 2017|Moved to Doing|Pheerathat Sae-Tang
-Design sequence diagram|20 Mar 2017|Moved to Doing|Pownthep Laokhunthot
-Design activity diagram|20 Mar 2017|Moved to Done|Pheerathat Sae-Tang
-Design sequence diagram|20 Mar 2017|Moved to Done|Pownthep Laokhunthot
-Develop API Document|25 Mar 2017|Created in Backlog|Pownthep Laokhunthot
-Develop API Document|25 Mar 2017|Moved to Doing|Pownthep Laokhunthot
-Develop API Document|25 Mar 2017|Moved to Done|Pownthep Laokhunthot
+Implementation of MapDataDrawer(String filename, int rows, int cols)|28 Mar 2017|Moved to Doing|Thayakorn Wisuttisen
+Implementation of MapDataDrawer(String filename, int rows, int cols)|28 Mar 2017|Moved to Done|Thayakorn Wisuttisen
