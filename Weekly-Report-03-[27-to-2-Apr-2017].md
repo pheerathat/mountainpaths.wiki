@@ -4,6 +4,8 @@ In this week, we, CSC319 students, assign the work to CSC105 students by telling
 
 **Mr. Thayakorn Wisuttisen**
 
+***
+
 Implement the method from the given problem contexts which are
   1. Implementation of MapDataDrawer(String filename, int rows, int cols)
   2. Implementation of int findMinValue()
