@@ -1,1 +1,7 @@
-created Weekly Report 06 [17 to 23 Apr 2017]
+***
+
+**Mr. Thayakorn Wisuttisen**
+
+   Fix method named int drawLowestElevPath(Graphics g, int row), so that it can randomly decided the direction to go.
+
+***
