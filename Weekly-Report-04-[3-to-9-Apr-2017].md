@@ -1,1 +1,1 @@
-aaaa
+There are no any activities due to Songkran recess.
