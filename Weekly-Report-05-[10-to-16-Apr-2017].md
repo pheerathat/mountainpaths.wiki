@@ -2,7 +2,7 @@
 
 **Mr. Thayakorn Wisuttisen**
 
-   Implement method named int drawLowestElevPath(Graphics g, int row)
+   Implement method named int drawLowestElevPath(Graphics g, int row) and found that drawLowestElevPath method has a bug.
 
 ***
 
