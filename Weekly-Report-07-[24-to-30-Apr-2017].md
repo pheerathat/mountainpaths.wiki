@@ -1,4 +1,3 @@
-***
 
 **Mr. Thayakorn Wisuttisen**
 
